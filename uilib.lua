@@ -1,3 +1,5 @@
+-- UILib by https://github.com/dudemedia9n
+
 -- Services
 local TweenService = game:GetService("TweenService")
 local RunService = game:GetService("RunService")
